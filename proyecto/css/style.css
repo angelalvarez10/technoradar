@@ -1,0 +1,1346 @@
+.modal-body img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+.modal-title {
+    font-weight: bold;
+}
+
+.btn {
+    margin-top: 5px;
+}
+
+.card {
+  border: none;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.modal-content {
+  border-radius: 12px;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+}
+
+/* Asegura que el footer esté siempre abajo */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background: #000046; /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #000046, #1cb5e0); /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #000046, #1cb5e0); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+main {
+    flex: 1; /* Esto hace que el contenido ocupe todo el espacio disponible */
+}
+
+footer {
+    background-color: #222; /* Ajusta color según tu diseño */
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Estilo base del nav */
+nav {
+    background: #000046; /* fallback */
+    background: -webkit-linear-gradient(to right, #000046, #1cb5e0);
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    padding: 10px 20px;
+}
+
+/* Estilo de los enlaces del nav */
+nav a {
+    color: white !important;   /* Forzar color blanco */
+    font-weight: bold;         /* Negrita */
+    text-decoration: none;     /* Quitar subrayado */
+    padding: 5px 10px;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+    border: 2px solid transparent; /* Evitar cambio de tamaño */
+}
+
+nav a:hover {
+    background-color: white;
+    color: black !important;
+    border: 2px solid white;
+    padding: 5px 8px; /* menos padding para caja más chica */
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+/* Estilo para el título "Productos más buscados" */
+h2.text-center {
+    color: white; /* texto blanco */
+    background: linear-gradient(to right, #000046, #1cb5e0); /* mismo color que el header */
+    padding: 15px 0;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* Barra completa para el título "Productos más buscados" */
+.section-titulo {
+    background-color: #2c2c2c; /* gris del header */
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0; /* elimina márgenes */
+    width: 100vw; /* ocupa todo el ancho de la ventana */
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+
+/* NAV PRINCIPAL */
+nav {
+    background: #000046; /* fallback */
+    background: -webkit-linear-gradient(to right, #000046, #1cb5e0);
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    padding: 18px 0; /* más alto */
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 1.1rem;
+    margin: 0 15px;
+    padding: 8px 14px;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: black !important;
+    background-color: white;
+    border: 2px solid white;
+    transform: scale(0.95); /* caja un poco más chica */
+}
+
+/* HEADER GENERAL */
+header {
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+/* Logo */
+.logo {
+    height: 130px;
+}
+
+/* Contenedor de búsqueda */
+header .d-flex.align-items-center {
+    flex: 1;
+    justify-content: center !important;
+}
+
+/* Barra de búsqueda centrada y agrandada */
+.search-input.form-control {
+    width: 600px !important;
+    font-size: 1.1rem !important;
+    padding: 12px 18px !important;
+    border-radius: 10px !important;
+    border: 2px solid #1cb5e0 !important;
+    outline: none !important;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15) !important;
+    text-align: center !important;
+}
+
+/* Íconos del header */
+.header-icons a {
+    color: white;
+    font-size: 28px;
+    margin-left: 25px;
+    transition: transform 0.2s;
+}
+
+.header-icons a:hover {
+    transform: scale(1.2);
+    color: #1cb5e0;
+}
+
+/* Forzar mismo estilo en TODAS las barras de búsqueda */
+header .search-input,
+header .d-flex .search-input {
+    width: 600px !important;
+    font-size: 1.1rem !important;
+    padding: 12px 18px !important;
+    border-radius: 10px !important;
+    border: 2px solid #1cb5e0 !important;
+    outline: none !important;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15) !important;
+    text-align: center !important;
+}
+
+/* Asegura el centrado dentro del header */
+header .d-flex.align-items-center {
+    flex: 1;
+    display: flex;
+    justify-content: center !important;
+    align-items: center;
+}
+
+/* Alinear el logo completamente a la izquierda y centrar la barra */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+}
+
+/* Contenedor del logo */
+header .d-flex.align-items-center {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex: 0 0 auto; /* evita que ocupe todo el espacio */
+}
+
+/* Ajuste del logo */
+.logo {
+    height: 70px;
+    margin-right: 20px;
+}
+
+/* Barra de búsqueda centrada en todo el header */
+.search-input {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 600px !important;
+    font-size: 1.1rem !important;
+    padding: 12px 18px !important;
+    border-radius: 10px !important;
+    border: 2px solid #1cb5e0 !important;
+    outline: none !important;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15) !important;
+    text-align: center !important;
+    background-color: #fff;
+}
+
+/* Iconos de usuario y favoritos */
+.header-icons a {
+    color: white;
+    font-size: 28px;
+    margin-left: 20px;
+    transition: transform 0.2s;
+}
+
+.header-icons a:hover {
+    transform: scale(1.2);
+}
+
+.section-titulo {
+    margin-top: 0 !important;
+}
+
+section.container.my-5 {
+    margin-top: 0 !important;
+}
+
+.section-titulo {
+    margin-bottom: 30px; /* separa el título de los productos */
+}
+
+section.container.my-5 {
+    margin-top: 50px; /* separa toda la sección de lo anterior */
+}
+
+.card.mb-4 {
+    border: 2px solid #cccccc; /* borde gris */
+    border-radius: 8px;
+    overflow: hidden; /* asegura que la línea divisoria no se pase */
+}
+
+.card-img-top {
+    border-bottom: 2px solid #cccccc; /* línea divisoria */
+}
+
+.card-body {
+    border-top: 2px solid #cccccc; /* línea divisoria dentro del producto */
+    padding-top: 15px;
+}
+
+.card-body h5 {
+    border-bottom: 1px solid #cccccc; /* línea divisoria debajo del título */
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+}
+
+.section-subtitulo {
+    color: #ffffff; /* blanco */
+    font-size: 1.1rem; /* ligeramente más grande */
+    font-weight: 400; /* elegante */
+    text-align: center;
+    margin-bottom: 30px; /* espacio debajo */
+    line-height: 1.5;
+    max-width: 800px; /* ancho controlado */
+    margin-left: auto;
+    margin-right: auto;
+    background: rgba(0, 0, 0, 0.3); /* ligero fondo translúcido */
+    padding: 10px 15px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+.section-subtitulo {
+    margin-bottom: 0; /* elimina el espacio debajo */
+}
+
+.container.my-5 {
+    margin-top: 0; /* elimina margen superior de la sección */
+}
+
+.btn-primary {
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    border: none;
+    color: white;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: white;
+    color: black;
+    border: 1px solid #000046;
+}
+
+.modal-body {
+    background-color: #f8f9fa; /* Color suave de fondo */
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    color: #333;
+}
+
+.modal-body img {
+    border-radius: 8px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.modal-body p {
+    font-size: 1rem;
+    margin: 8px 0;
+}
+
+.modal-body strong {
+    color: #000046; /* Acento del degradado */
+}
+
+.modal-body a {
+    color: #1cb5e0;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.modal-body a:hover {
+    text-decoration: underline;
+}
+
+.modal-content {
+    border-radius: 12px;
+    border: 1px solid #ccc; /* Borde gris suave */
+}
+
+/* Fondo degradado para toda la sección login */
+.login-section {
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    min-height: calc(100vh - 120px); /* Ajusta dejando espacio para header/footer */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+}
+
+/* Título principal */
+.login-section .section-titulo {
+    color: white;
+    font-size: 2.2rem;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Subtítulo */
+.login-section .section-subtitulo {
+    color: white;
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+/* Card del login */
+.login-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Etiquetas y campos */
+.login-card label {
+    font-weight: bold;
+}
+
+.login-card .form-control {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.login-card .form-control:focus {
+    border-color: #000046;
+    box-shadow: 0 0 5px rgba(0, 0, 70, 0.5);
+}
+
+/* Botón de login */
+.login-card .btn-login {
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    width: 100%;
+    transition: background 0.3s ease;
+}
+
+.login-card .btn-login:hover {
+    background: linear-gradient(to right, #1cb5e0, #000046);
+    color: white;
+}
+
+/* Link de registro */
+.login-card .text-center a {
+    color: #1cb5e0;
+    text-decoration: none;
+}
+
+.login-card .text-center a:hover {
+    text-decoration: underline;
+}
+
+/* Ajuste de footer */
+footer {
+    position: relative;
+}
+
+/* Ajuste general de header para login */
+header, nav {
+    z-index: 10;
+}
+
+/* Ajuste de formulario para login */
+.login-form-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Ajuste del login */
+.login-section {
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    min-height: calc(100vh - 120px);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Empuja hacia arriba */
+    padding: 20px 0; /* Reduce espacio superior */
+}
+
+/* Reduce el espacio entre nav e inicio de sesión */
+.section-titulo {
+    color: white;
+    font-size: 2.2rem;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 0; /* Quita espacio extra arriba */
+    margin-bottom: 15px; /* Mantener separación con subtítulo */
+}
+
+/* Subtítulo con más separación del título */
+.section-subtitulo {
+    color: white;
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 30px; /* Más espacio debajo */
+}
+
+/* Agranda el cuadro de login */
+.login-card {
+    background-color: white;
+    padding: 40px; /* Más espacio interno */
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    max-width: 500px; /* Más ancho */
+}
+
+/* Etiquetas y campos */
+.login-card label {
+    font-weight: bold;
+}
+
+.login-card .form-control {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.login-card .form-control:focus {
+    border-color: #000046;
+    box-shadow: 0 0 5px rgba(0, 0, 70, 0.5);
+}
+
+/* Botón de login */
+.login-card .btn-login {
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    width: 100%;
+    transition: background 0.3s ease;
+}
+
+.login-card .btn-login:hover {
+    background: linear-gradient(to right, #1cb5e0, #000046);
+    color: white;
+}
+
+/* Link de registro */
+.login-card .text-center a {
+    color: #1cb5e0;
+    text-decoration: none;
+}
+
+.login-card .text-center a:hover {
+    text-decoration: underline;
+}
+
+/* Contacto - Estilo general */
+.contacto-section {
+    padding: 50px 0;
+    background: #f8f9fa;
+}
+
+.contacto-titulo {
+    font-size: 2.2rem;
+    font-weight: bold;
+    text-align: center;
+    color: #ffffff;
+    background: #343a40;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.contacto-subtitulo {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.contacto-form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.contacto-form label {
+    font-weight: bold;
+    color: #333;
+}
+
+.contacto-form input,
+.contacto-form textarea {
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    font-size: 1rem;
+}
+
+.contacto-form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.contacto-form button {
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    border: none;
+    color: white;
+    font-weight: bold;
+    padding: 12px 20px;
+    border-radius: 5px;
+    transition: 0.3s ease;
+    width: 100%;
+}
+
+.contacto-form button:hover {
+    background: white;
+    color: #000046;
+    border: 1px solid #1cb5e0;
+}
+
+.contacto-info {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 1rem;
+}
+
+.contacto-info p {
+    margin: 10px 0;
+    color: #555;
+}
+
+/* Footer igual que el resto de la web */
+footer {
+    background: #343a40;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
+
+/* Ajustes para responsividad */
+@media (max-width: 768px) {
+    .contacto-form {
+        padding: 20px;
+    }
+}
+
+textarea {
+    max-width: 600px;
+    width: 100%;
+    min-height: 150px;
+    max-height: 300px;
+    resize: vertical;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.contacto-sobre-nosotros {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.sobre-nosotros-container,
+.contacto-container {
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    height: 100%;
+}
+
+.sobre-nosotros-container {
+    border-right: 2px solid #ccc; /* Línea divisoria */
+}
+
+.section-titulo {
+    background-color: #333; /* Banda negra */
+    color: white;
+    padding: 10px;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.section-subtitulo {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.contacto-container input,
+.contacto-container textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.contacto-container textarea {
+    max-width: 100%;
+    min-height: 150px;
+    max-height: 300px;
+    resize: vertical;
+}
+
+.contacto-container button {
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.contacto-container button:hover {
+    background: linear-gradient(to right, #1cb5e0, #000046);
+}
+
+.footer-fixed {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.contacto-sobre-nosotros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.sobre-nosotros-container,
+.contacto-container {
+    flex: 1 1 45%;
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.sobre-nosotros-container {
+    border-right: 2px solid #ccc;
+}
+
+.contacto-container {
+    border-left: 2px solid #ccc;
+}
+
+/* Títulos de sección */
+.section-titulo {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+/* Subtítulos */
+.section-subtitulo {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* Contacto: Inputs */
+.contacto-container input,
+.contacto-container textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.contacto-container textarea {
+    max-width: 100%;
+    min-height: 150px;
+    max-height: 300px;
+    resize: vertical;
+}
+
+/* Botón Contacto */
+.contacto-container button {
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    border: none;
+    padding: 12px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+    width: 100%;
+}
+
+.contacto-container button:hover {
+    background: linear-gradient(to right, #1cb5e0, #000046);
+}
+
+/* Ajuste de espacio entre columnas */
+@media (max-width: 992px) {
+    .contacto-sobre-nosotros {
+        flex-direction: column;
+    }
+
+    .sobre-nosotros-container,
+    .contacto-container {
+        border: none;
+    }
+}
+
+.contacto-sobre-nosotros .section-titulo {
+    width: 100%; /* Ocupa ancho del contenedor */
+    position: static; /* Evita que se salga */
+    margin: 0 0 20px 0; /* Separación debajo del título */
+    padding: 15px;
+    background-color: #333; /* Banda negra */
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.contacto-sobre-nosotros .sobre-nosotros-container,
+.contacto-sobre-nosotros .contacto-container {
+    padding-top: 20px; /* Separación interna */
+}
+
+.contacto-sobre-nosotros {
+    position: relative;
+    padding-top: 20px;
+}
+
+nav {
+    border-bottom: 4px solid #333; /* línea negra en la parte inferior */
+}
+
+.contacto-sobre-nosotros {
+    margin-top: 10px !important; /* antes estaba más grande */
+    padding-top: 10px !important; /* menos espacio interno arriba */
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* asegura altura mínima */
+}
+
+main {
+    flex: 1; /* hace que main crezca y empuje el footer abajo */
+}
+
+footer {
+    margin-top: auto; /* empuja el footer al final */
+}
+
+.login-section {
+    padding-top: 0; /* elimina espacio superior */
+}
+
+.section-titulo {
+    margin-top: 0 !important; /* asegura que no haya margen arriba */
+}
+
+.login-card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 450px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.login-card label {
+    font-weight: bold;
+    color: #333;
+}
+
+.login-card .form-control {
+    padding: 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.login-card .form-control:focus {
+    border-color: #1cb5e0;
+    box-shadow: 0 0 8px rgba(28, 181, 224, 0.5);
+    outline: none;
+}
+
+.login-card .btn-login {
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    color: white;
+    font-weight: bold;
+    padding: 14px;
+    border-radius: 8px;
+    border: none;
+    width: 100%;
+    font-size: 1.1rem;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.login-card .btn-login:hover {
+    background: linear-gradient(to right, #1cb5e0, #000046);
+    transform: scale(1.02);
+}
+
+.login-card .text-center a {
+    color: #1cb5e0;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.login-card .text-center a:hover {
+    text-decoration: underline;
+}
+
+.login-section {
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    min-height: calc(100vh - 120px);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 20px;
+}
+
+.section-titulo {
+    margin-top: 0 !important;
+    margin-bottom: 15px;
+    font-size: 2.4rem;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+}
+
+.section-subtitulo {
+    color: white;
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.login-section {
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    min-height: calc(100vh - 120px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    position: relative;
+}
+
+.login-section::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: url('login-background.jpg') no-repeat center center / cover;
+    opacity: 0.1;
+    z-index: 1;
+}
+
+.login-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 450px;
+    z-index: 2;
+}
+
+.login-card h2 {
+    margin-bottom: 15px;
+    font-size: 2rem;
+    color: #000046;
+    text-align: center;
+}
+
+.login-card p {
+    text-align: center;
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.login-card .social-login {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.login-card .social-login a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #eee;
+    color: #555;
+    font-size: 20px;
+    transition: background 0.3s ease;
+}
+
+.login-card .social-login a:hover {
+    background: #1cb5e0;
+    color: white;
+}
+
+.login-card .btn-login {
+    margin-top: 20px; /* espacio entre contraseña y botón */
+}
+
+main {
+    flex: 1;
+    max-height: 100vh; /* limita altura al 100% de la ventana */
+    overflow-y: auto; /* agrega scroll si es necesario */
+}
+
+/* ============================= */
+/* CELULARES (max-width: 767px) */
+/* ============================= */
+@media (max-width: 767px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+    }
+
+    .logo {
+        height: 50px;
+        margin-bottom: 10px;
+    }
+
+    .search-input {
+        width: 90% !important;
+        font-size: 1rem !important;
+        padding: 10px !important;
+    }
+
+    nav {
+        flex-direction: column;
+        padding: 10px 0;
+    }
+
+    .nav-link {
+        font-size: 1rem;
+        padding: 8px 10px;
+        margin: 5px 0;
+    }
+
+    .section-titulo {
+        font-size: 1.4rem;
+        padding: 10px;
+    }
+
+    .section-subtitulo {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+
+    .card {
+        margin: 10px;
+    }
+
+    .card-body h5 {
+        font-size: 1rem;
+    }
+
+    .login-card {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .contacto-sobre-nosotros {
+        flex-direction: column;
+        gap: 20px;
+        padding: 10px;
+    }
+
+    .sobre-nosotros-container,
+    .contacto-container {
+        border: none;
+        padding: 20px;
+    }
+
+    footer {
+        padding: 15px;
+        font-size: 0.9rem;
+    }
+}
+
+/* ============================= */
+/* TABLETS (min-width: 768px y max-width: 1023px) */
+/* ============================= */
+@media (min-width: 768px) and (max-width: 1023px) {
+    header {
+        padding: 15px 20px;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        height: 60px;
+        margin-bottom: 0;
+    }
+
+    .search-input {
+        width: 80% !important;
+        font-size: 1rem !important;
+        padding: 10px !important;
+    }
+
+    .nav-link {
+        font-size: 1rem;
+        padding: 8px 12px;
+    }
+
+    .section-titulo {
+        font-size: 1.6rem;
+        padding: 12px;
+    }
+
+    .section-subtitulo {
+        font-size: 1.05rem;
+        padding: 0 15px;
+    }
+
+    .card {
+        margin: 15px;
+    }
+
+    .login-card {
+        width: 80%;
+        padding: 30px;
+    }
+
+    .contacto-sobre-nosotros {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+}
+
+/* ============================= */
+/* DESKTOP (min-width: 1024px) */
+/* ============================= */
+@media (min-width: 1024px) {
+    header {
+        padding: 15px 40px;
+    }
+
+    .logo {
+        height: 70px;
+    }
+
+    .search-input {
+        width: 600px !important;
+    }
+
+    .nav-link {
+        font-size: 1.1rem;
+    }
+
+    .section-titulo {
+        font-size: 1.8rem;
+    }
+
+    .section-subtitulo {
+        font-size: 1.1rem;
+    }
+
+    .login-card {
+        width: 500px;
+        padding: 40px;
+    }
+
+    .contacto-sobre-nosotros {
+        flex-direction: row;
+    }
+}
+
+/* ===========================
+   Login: sobrescritura final
+   =========================== */
+
+/* Ajuste general de la sección login */
+.login-section {
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    min-height: calc(100vh - 120px);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px 0;
+}
+
+/* Card login refinada */
+.login-card {
+    background-color: white;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+    max-width: 400px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Título login */
+.login-card h2 {
+    color: black;
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Subtítulo login */
+.login-card p {
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Inputs login */
+.login-card .form-control {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+}
+
+.login-card .form-control:focus {
+    border-color: #000046;
+    box-shadow: 0 0 5px rgba(0, 0, 70, 0.5);
+}
+
+/* Botón login refinado */
+.btn-login {
+    background: linear-gradient(to right, #000046, #1cb5e0);
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    width: 100%;
+    margin-top: 10px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-login:hover {
+    background: linear-gradient(to right, #1cb5e0, #000046);
+    transform: scale(1.02);
+}
+
+/* Redes sociales login */
+.social-login {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-login a {
+    font-size: 1.5rem;
+    color: #000046;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-login a:hover {
+    color: #1cb5e0;
+    transform: scale(1.2);
+}
+
+/* Texto de registro */
+.login-card .text-center {
+    margin-top: 15px;
+    font-size: 0.95rem;
+}
+
+.login-card .text-center a {
+    color: #1cb5e0;
+    text-decoration: none;
+}
+
+.login-card .text-center a:hover {
+    text-decoration: underline;
+}
+
+/* Mensaje Bienvenida */
+.bienvenida-login {
+    font-size: 1.2rem;
+    color: black;
+    background: #f0f0f0;
+    padding: 10px;
+    text-align: center;
+    width: 100%;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+
+/* Fondo negro y texto blanco para el mensaje de bienvenida */
+.bienvenida-login {
+    font-size: 1.2rem;
+    color: white;
+    background: black;
+    padding: 10px;
+    text-align: center;
+    width: 100%;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+
+/* Hacer que el campo de contraseña tenga el mismo largo que el de usuario */
+.login-card input[type="password"] {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.login-card input[type="text"],
+.login-card input[type="password"] {
+    width: 100%;
+}
+
+#logoutBtn {
+    font-size: 0.9rem;
+    padding: 5px 10px;
+    margin-left: 10px;
+}
